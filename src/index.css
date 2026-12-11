@@ -1,0 +1,105 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  body {
+    margin: 0;
+    background-color: #080d16;
+    color: #ffffff;
+    font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+    overflow-x: hidden;
+    min-height: 100vh;
+  }
+}
+
+.font-display {
+  font-family: 'Outfit', sans-serif;
+}
+
+.font-mono-code {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Saturn Spinning Keyframes */
+@keyframes saturn-spin-rings {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes saturn-spin-reverse {
+  0% {
+    transform: rotate(360deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes saturn-cloud-drift {
+  0% {
+    transform: translateX(-40px);
+  }
+  100% {
+    transform: translateX(40px);
+  }
+}
+
+@keyframes saturn-precess-3d {
+  0% {
+    transform: rotateZ(-17deg) rotateY(-8deg);
+  }
+  50% {
+    transform: rotateZ(-12deg) rotateY(8deg);
+  }
+  100% {
+    transform: rotateZ(-17deg) rotateY(-8deg);
+  }
+}
+
+@keyframes saturn-ring-pulse {
+  0%, 100% {
+    filter: drop-shadow(0 0 16px rgba(0, 242, 254, 0.75)) drop-shadow(0 0 32px rgba(0, 114, 255, 0.45));
+  }
+  50% {
+    filter: drop-shadow(0 0 28px rgba(0, 242, 254, 1)) drop-shadow(0 0 55px rgba(0, 114, 255, 0.8));
+  }
+}
+
+.animate-saturn-spin {
+  animation: saturn-spin-rings 18s linear infinite;
+}
+
+.animate-saturn-spin-fast {
+  animation: saturn-spin-rings 6s linear infinite;
+}
+
+.animate-saturn-clouds {
+  animation: saturn-cloud-drift 8s ease-in-out infinite alternate;
+}
+
+.animate-saturn-precess {
+  animation: saturn-precess-3d 10s ease-in-out infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(11, 15, 25, 0.8);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 242, 254, 0.25);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 242, 254, 0.5);
+}

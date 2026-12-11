@@ -1,0 +1,6 @@
+{
+  "name": "NEON - Siberik AI Asistan",
+  "description": "Sistem aktif, emirlerini bekliyorum kanka! Reaktif siber Satürn, sesli yanıt, komuta merkezi ve Türkçe yapay zeka.",
+  "requestFramePermissions": ["microphone", "camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
